@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Lora, Avenir, Helvetica, Arial, sans-serif;
+  letter-spacing: .07rem;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+   font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.Ubuntu{
+  font-family: Ubuntu;
+}
+.tab-bg{
+  background-color: #242424;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='16' viewBox='0 0 12 16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4 .99C4 .445 4.444 0 5 0c.552 0 1 .45 1 .99v4.02C6 5.555 5.556 6 5 6c-.552 0-1-.45-1-.99V.99zm6 8c0-.546.444-.99 1-.99.552 0 1 .45 1 .99v4.02c0 .546-.444.99-1 .99-.552 0-1-.45-1-.99V8.99z' fill='%2316a3d3' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+.box-shadow{
+  box-shadow: inset #16A3D3 0px 0px 15px;
+}
+.t-shad{
+  text-shadow: #16A3D3 1px 0 15px;
+}
+
+.t-shad-blur{
+  text-shadow: #16A3D3 1px 0 20px;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+
+
